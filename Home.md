@@ -10,10 +10,9 @@ Structure to link one piece of information to other pieces of information.
 [Click here for example](https://github.com/vivekhathwar/Ontology/wiki/Example)
 
 **Concepts used**
-
-1.Tf-idf 
-2.Word2vec
-3.Cosine similarity
+* 
+*
+*
 
 **Objectives**
 The objectives of this project:
