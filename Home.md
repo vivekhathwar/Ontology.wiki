@@ -7,4 +7,4 @@ Representation of formal naming and definition of the categories, properties and
 
 Structure to link one piece of information to other pieces of information.
 
-Eg:
+[Example:](https://github.com/vivekhathwar/Ontology/wiki/Example)
