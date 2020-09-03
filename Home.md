@@ -51,4 +51,4 @@ Different sections are explained to understand the used model:
 
 6. [https://ieeexplore.ieee.org/document/7960021](https://ieeexplore.ieee.org/document/7960021)
 
-7.[http://www.academia.edu/Documents/in/Semantic_Web_technology_-_Ontologies](http://www.academia.edu/Documents/in/Semantic_Web_technology_-_Ontologies)
+7. [http://www.academia.edu/Documents/in/Semantic_Web_technology_-_Ontologies](http://www.academia.edu/Documents/in/Semantic_Web_technology_-_Ontologies)
